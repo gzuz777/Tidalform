@@ -1,0 +1,23 @@
+#view{cursor:grab;z-index:0}#view:active{cursor:grabbing}.veil{z-index:0;background:linear-gradient(180deg,#030608e8,transparent 26%,transparent 53%,#02050980 69%,#030507fa 96%)}.hud{top:13%}.hud strong{font-size:14px}
+#tour h1{font-size:clamp(45px,6vw,104px);letter-spacing:-.065em;margin:10px 0}.hero{bottom:132px}.sub{font-size:14px}
+#inspect{position:absolute;right:4%;top:40%;transform:translateY(-40%);display:grid;gap:5px}
+#inspect button,#detail{background:#080f19dc;border:1px solid #ffffff38;color:white;border-radius:10px;min-height:39px;padding:0 10px;font-size:13px;backdrop-filter:blur(9px)}
+#inspect button{font-size:19px;width:40px;padding:0}#inspect svg{vertical-align:middle}#inspect button:hover,#detail:hover{border-color:var(--o);color:var(--o)}
+#detail{position:absolute;left:4%;top:22%;font:11px monospace;text-transform:uppercase;letter-spacing:.5px}
+#layersPanel{position:absolute;top:calc(22% + 46px);left:4%;display:grid;gap:4px;z-index:2}
+#layersPanel button{font:11px monospace;letter-spacing:.6px;text-align:left;text-transform:uppercase;background:#050911ed;border:1px solid #ffffff69;color:white;padding:10px 13px}
+#layersPanel button[aria-pressed=true]{background:var(--o);color:#100d0b}
+#tour [hidden]{display:none!important}
+#tourSeek{position:absolute;bottom:88px;left:4%;width:92%;height:18px;margin:0;cursor:pointer;accent-color:var(--o);background:none}
+#speed{border:0;color:white;font:13px monospace;min-width:42px;padding:8px 0}
+#tour .deck{bottom:22px}#tour .counts{white-space:nowrap}
+#tour .transport{gap:6px}
+#status{position:absolute;top:15%;left:50%;transform:translateX(-50%);padding:9px 13px;background:#111d29;color:white;border-radius:12px;font-size:13px}
+#status:empty{display:none}
+body.focus header,body.focus #tour>:not(#view):not(#restore){display:none!important}
+#restore{position:absolute;bottom:20px;right:4%;background:#10131ac9}
+@media(max-width:850px){.actions a[href]{display:inline-block;font-size:12px;color:#eee}.actions{gap:8px}#tour .hero{bottom:140px;display:block}#tour .hero button{margin-top:14px;padding:13px;font-size:13px}#tour .deck{display:block;bottom:17px}#tour .transport{position:absolute;right:0;bottom:76px}#tourSeek{bottom:91px}#tour h1{font-size:11.6vw}#tour .hud{top:12%}#detail{top:19%}#layersPanel{top:calc(19% + 43px)}#tour nav button{font-size:11px}#tour nav{gap:6px}#inspect button{width:35px;min-height:34px}#inspect{top:37%}#tour .counts{display:none}}
+@media(max-height:660px){#tour .hud{display:none}#detail{top:17%}#layersPanel{top:calc(17% + 42px)}#tour .hero{bottom:104px}#tour .hero h1{font-size:36px}#tourSeek{bottom:74px}#tour .deck{bottom:8px}#inspect{top:34%}}
+@media(max-width:850px){#tour .transport{bottom:84px}#tour .hero{bottom:123px}#tour .hero button{max-width:52vw}#tour .deck nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}#tour .deck nav small{display:block}#tourSeek{bottom:70px}#tour #speed{font-size:12px;min-width:34px}}
+@media(max-width:410px){header .brand svg{display:none}.actions .pill{font-size:10px}header .brand{font-size:16px}#tour .hero button{font-size:12px;padding:12px}.sub{font-size:12px}}
+#stationMap{display:inline-block;pointer-events:auto;margin-top:9px;color:#88e2e4;font-size:13px;text-decoration:none}#stationMap:hover{text-decoration:underline}
